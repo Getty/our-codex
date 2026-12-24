@@ -1,5 +1,7 @@
 # our-codex
 
+![our-codex: a llama in a customs uniform stamps papers and sends them through a tube](assets/github.png)
+
 *From each `.claude/`, to each `AGENTS.md`.*
 
 Bridge your [Claude Code](https://claude.ai/code) skills and agents to [OpenAI Codex](https://developers.openai.com/codex/cli/). Write your knowledge base once in `.claude/`, use it everywhere.
